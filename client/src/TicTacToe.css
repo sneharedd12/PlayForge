@@ -1,0 +1,78 @@
+
+.tic-game {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 35px;
+  background: #fff9f0;
+  border: 1px solid #d8c2a5;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.tic-game h2 {
+  color: #7651a8;
+  margin-bottom: 15px;
+}
+
+.tic-status {
+  color: #6d5a4d;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.tic-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 330px;
+  margin: auto;
+}
+
+.tic-cell {
+  height: 100px;
+  background: #ead9c1;
+  border: 2px solid #d8c2a5;
+  border-radius: 12px;
+  font-size: 38px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #35271f;
+}
+
+.tic-cell:hover:enabled {
+  background: #dfc8a9;
+}
+
+.tic-cell.player-x {
+  color: #7651a8;
+}
+
+.tic-cell.player-o {
+  color: #a65b38;
+}
+
+.tic-restart {
+  margin-top: 25px;
+  padding: 13px 28px;
+  background: #7651a8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tic-restart:hover {
+  background: #5e3e8c;
+}
+
+@media (max-width: 600px) {
+  .tic-game {
+    margin: 25px 12px;
+    padding: 20px;
+  }
+
+  .tic-cell {
+    height: 80px;
+  }
+}
